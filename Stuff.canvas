@@ -1,0 +1,23 @@
+{
+	"nodes":[
+		{"id":"28ee533b0eed926a","type":"group","x":1020,"y":-280,"width":1775,"height":440,"label":"Zeitformen"},
+		{"id":"002ea96659e5e912","type":"file","file":"gitfolder/Leyrisch/Grammatik/Zeitformen/Zeitformen.md","x":2375,"y":-260,"width":400,"height":400},
+		{"id":"63fc44560f47c1ee","type":"file","file":"gitfolder/Other Assets/Pasted image 20250811214208.png","x":-800,"y":-940,"width":988,"height":667},
+		{"id":"0b29231c52dc8be9","type":"link","url":"https://chatgpt.com/c/689a130a-7f0c-8332-b790-3649dfd310f7","x":-653,"y":-200,"width":694,"height":680},
+		{"id":"f0ed2816246c4433","type":"text","text":"1. **Phonetik & Phonologie** – Welche Laute gibt es? (Konsonanten, Vokale, Betonung, Tonhöhen)\n2. ~~**Schrift** – Eigenes Alphabet, modifiziertes existierendes oder nur Lautschrift? Schreibrichtung?~~\n3. **Morphologie** – Wie werden Wörter gebildet? (z. B. Präfixe, Suffixe, Wortstämme, Flexionen)\n4. **Syntax** – Satzbau: z. B. Subjekt–Verb–Objekt (SVO) oder Verb–Subjekt–Objekt (VSO)?\n5. **Grammatikregeln** – Zeitformen, Fälle, Pluralbildung, Geschlechter, Artikel, Negationen usw.\n6. **Wortarten** – Wie funktionieren Nomen, Verben, Adjektive, Pronomen, Präpositionen?\n7. **Wortschatz** – Grundvokabular (Zahlen, Farben, Alltagsbegriffe) und Wortbildungslogik.\n8. **Aussprache- und Rechtschreibregeln** – Einheitliche Regeln für Laut–Schrift-Zuordnung.\n9. **Besonderheiten** – Idiome, Sprichwörter, Höflichkeitsstufen, Dialekte, kulturelle Eigenheiten.\n","x":500,"y":-785,"width":922,"height":345},
+		{"id":"2a7995296383579c","type":"file","file":"gitfolder/Leyrisch/Grammatik/Alphabet.md","x":300,"y":-1120,"width":600,"height":285},
+		{"id":"204df47ac81e3258","type":"file","file":"gitfolder/Leyrisch/Grammatik/Syntax.md","x":761,"y":-1520,"width":400,"height":340},
+		{"id":"2a8914222bb51b99","type":"file","file":"gitfolder/Leyrisch/Grammatik/Aussprache- & Schreibregeln.md","x":329,"y":-273,"width":571,"height":414},
+		{"id":"1b3d2b424a2435a4","type":"file","file":"gitfolder/Leyrisch/Grammatik/Zeitformen/Abituál.md","x":1040,"y":-260,"width":400,"height":400},
+		{"id":"c1a0a9fd2748490d","type":"file","file":"gitfolder/Leyrisch/Grammatik/Zeitformen/Präsens.md","x":1485,"y":-260,"width":400,"height":400},
+		{"id":"cf56524628e9ac90","type":"file","file":"gitfolder/Leyrisch/Grammatik/Zeitformen/Präteritum.md","x":1930,"y":-260,"width":400,"height":400}
+	],
+	"edges":[
+		{"id":"52c518890a5e7221","fromNode":"63fc44560f47c1ee","fromSide":"bottom","toNode":"0b29231c52dc8be9","toSide":"top"},
+		{"id":"ce62e2a4d66ea658","fromNode":"f0ed2816246c4433","fromSide":"left","toNode":"2a7995296383579c","toSide":"left"},
+		{"id":"8d08a6f69aa82f7f","fromNode":"63fc44560f47c1ee","fromSide":"right","toNode":"f0ed2816246c4433","toSide":"left"},
+		{"id":"7821d6e0c673b11f","fromNode":"f0ed2816246c4433","fromSide":"top","toNode":"204df47ac81e3258","toSide":"bottom"},
+		{"id":"70aeb3c329e6a0fc","fromNode":"f0ed2816246c4433","fromSide":"bottom","toNode":"2a8914222bb51b99","toSide":"top"},
+		{"id":"c38a0b2a4bad5305","fromNode":"f0ed2816246c4433","fromSide":"bottom","toNode":"28ee533b0eed926a","toSide":"left"}
+	]
+}

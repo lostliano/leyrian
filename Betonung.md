@@ -1,0 +1,2 @@
+### Betonung
+Standardmäßig wird immer die vorletzte Silbe eines Worts betont. Bei Ausnahmen befindet sich über dem betonten Vokal (bei Fällen wie ai dem ersten Vokal der Vokalgruppe) ein Akzent nach rechts (genannt "[[Aizènto]]") 
