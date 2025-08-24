@@ -1,0 +1,18 @@
+views:
+  - type: table
+    name: Table
+    filters:
+      and:
+        - file.hasTag("wort-eintrag")
+    order:
+      - file.name
+      - Deutsch
+      - Leyrisch
+      - Wortart
+      - Beispielsatz
+      - tags
+    columnSize:
+      note.Deutsch: 302
+      note.Leyrisch: 162
+      note.Wortart: 119
+      note.Beispielsatz: 720
